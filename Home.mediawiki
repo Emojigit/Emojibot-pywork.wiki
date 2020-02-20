@@ -1,0 +1,3 @@
+Welcome to the Emojibot python wiki!
+* [[About]]
+* [https://zh.wikipedia.org/wiki/User:Emojibot-pywork Bot on zhwikipedia]
